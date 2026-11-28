@@ -1,0 +1,15 @@
+# Moss Tasks API Evaluation – Python Dependencies
+# Install: pip install -r requirements.txt
+
+# HTTP client
+httpx>=0.27.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-mock>=3.14.0
+
+# Utilities
+rich>=13.0.0        # Pretty logging / tables in scripts
